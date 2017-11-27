@@ -2,7 +2,10 @@
 * Most Linux / macOS installations are shipped with Python installed by default. To verify:
 * Open up Terminal.app
 * Run python
-* You should be presented with some Python version information and an interpreter prompt, denoted by >>>
+* You should be presented with some Python version information and an interpreter prompt, denoted by:
+    
+        >>>
+
 * Once you've confirmed your install, type exit() or simply close Terminal.app 
 * If you don't have Python installed:
     * macOS: Download and run through the dmg installer here: https://www.python.org/downloads/release/python-2714/. You can also try Homebrew if you'd rather.

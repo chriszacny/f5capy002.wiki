@@ -1,1 +1,187 @@
-temp
+## Class Overview
+
+![Python Learning Roadmap](https://github.com/chriszacny/ecapy102/blob/master/wiki_resources/images/pymap.png)
+
+## Introductions
+
+* Lightning intros
+
+## The Python REPL / Interpreter and Basic Screen Printing
+
+* Python Overview
+* https://docs.python.org/2/tutorial/interpreter.html
+### Practice: 
+    * Start the python interpreter
+    * print 'Hello World!' to your screen
+    * exit out of the interpreter
+
+## Variables and Primitive Data Types
+
+* https://docs.python.org/3/library/stdtypes.html#built-in-types
+* Arithmetic operators ( +, -, **, %, *** )
+* type()
+* Integers, Floating Point, decimal module
+    * 2vs3issue: What is the type of the variable from this expression? number = 3 * 0.5
+    * https://docs.python.org/2/tutorial/floatingpoint.html
+### Practice:
+
+        $ python        ## Run the Python interpreter
+        >>> a = 6       
+        >>> a           
+        >>> a + 2
+        >>> a = 'hi'    
+        >>> a
+        >>> len(a)      
+        >>> a + len(a)  
+        >>> a + str(len(a))  
+        >>> foo         
+        >>> ^D          ## type CTRL-d to exit (CTRL-z in Windows/DOS terminal)
+
+## Basics of Functions
+* Creating a Function in Python
+
+        def my_function():        
+            print('Hello world!')
+
+* Function arguments (basic explanation)
+
+        def my_function(an_integer):
+            print(an_integer)
+
+* Exiting a function
+
+        def my_function(an_integer):
+            i = 0
+            if i < an_integer:
+                return 'Less'
+            else:
+                return 'Greater than or equal'
+
+* Functions are [first class objects](http://stackoverflow.com/questions/245192/what-are-first-class-objects) and can be assigned to variables and such:
+
+        def my_function(an_integer):
+            print(an_integer)
+
+        function_pointer = my_function
+        function_pointer(1234)
+
+    * This allows for implementation of the [Strategy Design Pattern](https://en.wikipedia.org/wiki/Strategy_pattern) without the use of OOP classes. 
+    * It is also required for using things like the sorted() function.
+
+## Conditionals and Scope
+* if statement syntax
+
+        >>> x = int(raw_input("Please enter an integer: "))
+        Please enter an integer: 42
+        >>> if x < 0:
+        ...     x = 0
+        ...     print 'Negative changed to zero'
+        ... elif x == 0:
+        ...     print 'Zero'
+        ... elif x == 1:
+        ...     print 'Single'
+        ... else:
+        ...     print 'More'
+        ...
+        More 
+
+* Equality in Python
+    * 'is' vs '=='
+        * "You use == when comparing values and is when comparing identities."
+            * Paraphrased from [http://stackoverflow.com/questions/2988017/string-comparison-in-python-is-vs](http://stackoverflow.com/questions/2988017/string-comparison-in-python-is-vs)
+    * Boolean comparison
+    * 'None'
+    * 'id()' function
+        * Memory address of the object
+
+                >>> test1 = 1
+                >>> test2 = test1
+                >>> test3 = test2
+                >>> id(test1)
+                140377302549352
+                >>> id(test2)
+                140377302549352
+                >>> id(test3)
+                140377302549352
+
+### Python indenting and scope
+
+* Indentation to denote scope (4 spaces per level)
+* Will the print statement below work? Try it!
+
+        >>> if 1 == 1:
+        ...     asdf = 1234
+        ... 
+        >>> print(asdf)
+
+* LEGB Rule - paraphrased from: [http://stackoverflow.com/questions/291978/short-description-of-python-scoping-rules](http://stackoverflow.com/questions/291978/short-description-of-python-scoping-rules).
+    * L, Local — Names assigned in any way within a function (def or lambda)), and not declared global in that function.
+    * E, Enclosing function locals — Name in the local scope of any and all enclosing functions (def or lambda), from inner to outer.
+    * G, Global (module) — Names assigned at the top-level of a module file, or declared global in a def within the file.
+    * B, Built-in (Python) — Names preassigned in the built-in names module : open,range,SyntaxError,...
+
+
+## Python Source Code, Packages and Modules
+### Definitions
+* Package: A directory of Python modules.
+* Module: A Python source file.
+
+### Laying out a Python project
+
+        MyFilePackage (this is a package)
+            \__init__.py (this is a module)
+            \my_file_opener.py (this is a module)
+            \my_database_manipulator.py (this is a module)
+            \test
+                \test_my_file_opener.py (this is a module)
+                \test_my_database_manipulator.py (this is a module)
+
+* Imports
+* if \_\_name\_\_ == '\_\_main\_\_'
+* Comments in code: # and """ """
+### Practice:
+    * On your computer, create a Python package that has the following structure:
+
+            FibonacciCalculator
+                \__init__.py
+                \fibonnaci_calculator.py
+
+    * Implement fibonnaci_calculator.py:
+
+            def calculate(n):
+                #TODO
+
+
+            def main():
+                # This is a tester function
+                print('Value of calculate for n=4 is: ' % calculate(4))
+                print('Value of calculate for n=12 is: ' % calculate(12))
+
+
+            if __name__ == '__main__':
+                main()
+
+    * Once the package works, import the calculate function using a new module called tester_module.py as such:
+
+            import sys
+            from FibonacciCalculator.fibonnaci_calculator import calculate
+
+
+            def main():
+                print('Please enter the fibonnaci value you wish to calculate: ')
+                number_to_calculate = input()
+                print('The value is: %s' % calculate(number_to_calculate))
+
+
+            if __name__ == '__main__':
+                main()
+                
+    * The ultimate project layout will look like:
+
+            tester_module.py
+            FibonacciCalculator
+                \__init__.py
+                \fibonnaci_calculator.py
+
+## Next Steps and Homework
+* Read through and do homework at end: https://developers.google.com/edu/python/strings

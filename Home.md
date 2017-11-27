@@ -1,8 +1,9 @@
 # F5 Code Academy - Python 002
-## What
-Welcome to F5 Code Academy (F5CA) - Python 002. This course intends to be a brief introduction to the Python programming language. It should give you a solid background to start using Python in your own personal projects at F5 and at home.
 ## Objective
-We're going to make our way through the 2-day [Google Python class](https://developers.google.com/edu/python/). As mentioned above, this should give you a solid background to start using Python in whatever manner you see fit.
+Welcome to F5 Code Academy (F5CA) - Python 002. This course intends to be a brief introduction to the Python programming language. 
+
+We're going to make our way through the 2-day [Google Python class](https://developers.google.com/edu/python/). It should give you a solid background to start using Python in your own personal projects at F5 and at home.
+ 
 ## Why Python?
 Several reasons:
 

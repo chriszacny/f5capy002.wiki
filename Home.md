@@ -35,4 +35,4 @@ If most of the above sounds completely foreign to you, keep a lookout in the fut
 In contrast to what the author says in the above tutorial, now is the time to start using __Python 3__ in all of your projects. Having said that, given the above tutorial is written in Python 2, we'll be using that. I will point out 2 vs 3 conflicts where they come up.
 
 ## What Next?
-* Please go through the steps on [Pre Class Setup Instructions]() to get started.
+* Please go through the steps on [Pre Class Setup Instructions](https://github.com/chriszacny/f5capy002/wiki/Pre-Class-Setup-Instructions) to get started.

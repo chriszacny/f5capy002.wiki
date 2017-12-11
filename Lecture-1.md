@@ -48,11 +48,39 @@ Dynamic typing:
         print(a)
         a = 'qwerty'
 
+* Types:
+    * Booleans
+        * True / False
+        * All Python objects can be tested for truth values. 
+        * How object values evaluate to False:
+            * constants defined to be false: None and False.
+            * zero of any numeric type: 0, 0.0, 0j, Decimal(0), Fraction(0, 1)
+            * empty sequences and collections: '', (), [], {}, set(), range(0)
+    * Numerics
+        * int(), float(), complex()
+        * sys.float_info
+        * Standard bit twiddling operations, e.g. 
+
+                >>> a = 2
+                >>> a<<1
+                4
+                >>> a<<2
+                8
+
+    * Sequences
+        * Text sequences are strings: str()
+        * Lists, tuples
+    * Hashables
+        * Dictionaries
+        * Sets
+    * bytes, bytearrays
 * type()
 * Arithmetic operators ( +, -, *, /, **, % )
 * Integers, Floating Point, decimal module
     * 2vs3issue: What is the type of the variable from this expression? number = 3 * 0.5
     * https://docs.python.org/2/tutorial/floatingpoint.html
+
+
 ### Practice:
 
         $ python        ## Run the Python interpreter
@@ -87,6 +115,8 @@ Dynamic typing:
             else:
                 return 'Greater than or equal'
 
+* No return statement defaults to `return None`
+
 * Functions are [first class objects](http://stackoverflow.com/questions/245192/what-are-first-class-objects) and can be assigned to variables and such:
 
         def my_function(an_integer):
@@ -97,6 +127,9 @@ Dynamic typing:
 
     * This allows for implementation of the [Strategy Design Pattern](https://en.wikipedia.org/wiki/Strategy_pattern) without the use of OOP classes. 
     * It is also required for using things like the sorted() function.
+    * Built-in functions:
+        * Always favor builtins. For example, don't try to come up with your own len() function to calculate the size of a string; the reason is, the builtins execute directly via C code, so they are very fast. If you build your own, unless you build your own C-extension, it will be nowhere near as fast.
+        * Useful builtins: print(), str(), len(), open(), range()
 
 ## Conditionals and Scope
 * if statement syntax

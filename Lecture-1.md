@@ -18,7 +18,7 @@
 ## Variables and Primitive Data Types
 
 * https://docs.python.org/3/library/stdtypes.html#built-in-types
-* Arithmetic operators ( +, -, **, %, *** )
+* Arithmetic operators ( +, -, *, /, **, % )
 * type()
 * Integers, Floating Point, decimal module
     * 2vs3issue: What is the type of the variable from this expression? number = 3 * 0.5

@@ -6,20 +6,50 @@
 
 * Lightning intros
 
+## F5 Code Academy
+
+* Contribute / Teach!
+
 ## The Python REPL / Interpreter and Basic Screen Printing
 
 * Python Overview
+
+Python is a dynamic, interpreted object oriented programming language aimed at helping you get stuff done, in addition to being an excellent systems integration language. 
+
 * https://docs.python.org/2/tutorial/interpreter.html
 ### Practice: 
-    * Start the python interpreter
-    * print 'Hello World!' to your screen
-    * exit out of the interpreter
+* Start the python interpreter
+* Run the following code on your machine:
+
+        import SimpleHTTPServer
+        import SocketServer
+
+        PORT=8000
+        handler = SimpleHTTPServer.SimpleHTTPRequestHandler
+        httpd = SocketServer.TCPServer(("", PORT), handler)
+        httpd.serve_forever()
+
+* exit out of the interpreter
+
+* Python implementations: CPython is the standard
 
 ## Variables and Primitive Data Types
 
 * https://docs.python.org/3/library/stdtypes.html#built-in-types
-* Arithmetic operators ( +, -, *, /, **, % )
+* Python is dynamic and strongly typed
+
+Strong typing: this will not work:
+
+        a = 1 + 'x'
+
+Dynamic typing:
+
+        a = 1
+        print(a)
+        a = 'qwerty'
+
 * type()
+* Arithmetic operators ( +, -, *, /, **, % )
 * Integers, Floating Point, decimal module
     * 2vs3issue: What is the type of the variable from this expression? number = 3 * 0.5
     * https://docs.python.org/2/tutorial/floatingpoint.html
@@ -139,7 +169,7 @@
 * Imports
 * if \_\_name\_\_ == '\_\_main\_\_'
 * Comments in code: # and """ """
-### Practice:
+### Practice / Homework:
     * On your computer, create a Python package that has the following structure:
 
             FibonacciCalculator
@@ -183,5 +213,6 @@
                 \__init__.py
                 \fibonnaci_calculator.py
 
-## Next Steps and Homework
-* Read through and do homework at end: https://developers.google.com/edu/python/strings
+### More Homework if You Want:
+* Crank out some HackerRank exercises: https://www.hackerrank.com/domains/python/
+    * You might need to delve more into lists, dictionaries and strings.

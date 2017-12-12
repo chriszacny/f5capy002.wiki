@@ -140,6 +140,9 @@ Dynamic typing:
         * Always favor builtins. For example, don't try to come up with your own len() function to calculate the size of a string; the reason is, the builtins execute directly via C code, so they are very fast. If you build your own, unless you build your own C-extension, it will be nowhere near as fast.
         * Useful builtins: print(), str(), len(), open(), range()
 
+### Practice:
+Create a function that takes one integer argument and returns its value, multiplied by 2
+
 ## Conditionals and Scope
 * if statement syntax
 

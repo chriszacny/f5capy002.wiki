@@ -18,8 +18,8 @@ Python is a dynamic, interpreted object oriented programming language aimed at h
 
 * https://docs.python.org/2/tutorial/interpreter.html
 ### Practice: 
-* Start the python interpreter
-* Run the following code on your machine:
+* Go to command line
+* Put the following code in simple_webserver.py:
 
         import SimpleHTTPServer
         import SocketServer
@@ -29,9 +29,22 @@ Python is a dynamic, interpreted object oriented programming language aimed at h
         httpd = SocketServer.TCPServer(("", PORT), handler)
         httpd.serve_forever()
 
-* exit out of the interpreter
+* run: `python simple_webserver.py`
+
+* An even easier way:
+
+        python -m SimpleHTTPServer 8000
 
 * Python implementations: CPython is the standard
+
+* Python interpreter
+
+### Practice:
+
+        >>>'Testing 123'
+        >>>import SimpleHTTPServer
+        >>>1+1
+        >>>exit()
 
 ## Variables and Primitive Data Types
 

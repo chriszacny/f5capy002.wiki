@@ -207,12 +207,12 @@ Dynamic typing:
 
             FibonacciCalculator
                 \__init__.py
-                \fibonnaci_calculator.py
+                \fibonacci_calculator.py
 
-    * Implement fibonnaci_calculator.py:
+    * Implement fibonacci_calculator.py:
 
             def calculate(n):
-                #TODO
+                #TODO - implement the non-memoized approach for now.
 
 
             def main():
@@ -227,24 +227,23 @@ Dynamic typing:
     * Once the package works, import the calculate function using a new module called tester_module.py as such:
 
             import sys
-            from FibonacciCalculator.fibonnaci_calculator import calculate
+            from FibonacciCalculator.fibonacci_calculator import calculate
 
 
             def main():
-                print('Please enter the fibonnaci value you wish to calculate: ')
-                number_to_calculate = input()
+                number_to_calculate = input('Please enter the fibonacci value you wish to calculate: ')
                 print('The value is: %s' % calculate(number_to_calculate))
 
 
             if __name__ == '__main__':
                 main()
-                
+
     * The ultimate project layout will look like:
 
             tester_module.py
             FibonacciCalculator
                 \__init__.py
-                \fibonnaci_calculator.py
+                \fibonacci_calculator.py
 
 ### More Homework if You Want:
 * Crank out some HackerRank exercises: https://www.hackerrank.com/domains/python/

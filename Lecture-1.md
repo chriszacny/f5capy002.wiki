@@ -230,8 +230,8 @@ Create a function that takes one integer argument and returns its value, multipl
 
             def main():
                 # This is a tester function
-                print('Value of calculate for n=4 is: ' % calculate(4))
-                print('Value of calculate for n=12 is: ' % calculate(12))
+                print('Value of calculate for n=4 is: %s' % calculate(4))
+                print('Value of calculate for n=12 is: %s' % calculate(12))
 
 
             if __name__ == '__main__':

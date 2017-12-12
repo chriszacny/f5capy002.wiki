@@ -89,10 +89,6 @@ Dynamic typing:
     * bytes, bytearrays
 * type()
 * Arithmetic operators ( +, -, *, /, **, % )
-* Integers, Floating Point, decimal module
-    * 2vs3issue: What is the type of the variable from this expression? number = 3 * 0.5
-    * https://docs.python.org/2/tutorial/floatingpoint.html
-
 
 ### Practice:
 

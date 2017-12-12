@@ -12,9 +12,10 @@
 
 ## The Python REPL / Interpreter and Basic Screen Printing
 
-* Python Overview
-
-Python is a dynamic, interpreted object oriented programming language aimed at helping you get stuff done, in addition to being an excellent systems integration language. 
+* Python / Class Overview
+    * Python is a dynamic, interpreted object oriented programming language aimed at helping you get stuff done, in addition to being an excellent systems integration language. 
+    * First two sessions: Core Python
+    * Second two sessions: Useful Python Modules
 
 * https://docs.python.org/2/tutorial/interpreter.html
 ### Practice: 

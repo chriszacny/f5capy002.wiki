@@ -5,7 +5,7 @@ We'll focus most of our time in an interactive learning tool, so there won't be 
 # Setup
 Please create an account for Katakoda at: [https://www.katacoda.com](https://www.katacoda.com), as this is the tool we'll be using today.
 
-# Strings
+# Review, and Strings
 asdf
 
 # Lists and Loops

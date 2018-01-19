@@ -6,14 +6,14 @@ We'll focus most of our time in an interactive learning tool, so there won't be 
 Please create an account for Katakoda at: [https://www.katacoda.com](https://www.katacoda.com), as this is the tool we'll be using today.
 
 # Review
-Start up this scenario: [https://katacoda.com/chriszacny/scenarios/f5ca-python002-lesson2-review](https://katacoda.com/chriszacny/scenarios/f5ca-python002-lesson2-review)
+Scenario: [https://katacoda.com/chriszacny/scenarios/f5ca-python002-lesson2-review](https://katacoda.com/chriszacny/scenarios/f5ca-python002-lesson2-review)
 
 # Strings
-asdf
+Scenario: asdf
 
 
 # Lists and Loops
-asdf
+Scenario: asdf
 
 # Dictionaries
-asdf
+Scenario: asdf

@@ -18,4 +18,4 @@ Scenario: [https://www.katacoda.com/chriszacny/scenarios/f5ca-python002-lesson2-
 Scenario: [https://www.katacoda.com/chriszacny/scenarios/f5ca-python002-lesson2-strings-exercise](https://www.katacoda.com/chriszacny/scenarios/f5ca-python002-lesson2-strings-exercise)
 
 # Introduction to Sequences
-Scenario []()
+Scenario [https://www.katacoda.com/chriszacny/scenarios/f5ca-python002-lesson2-sequences](https://www.katacoda.com/chriszacny/scenarios/f5ca-python002-lesson2-sequences)

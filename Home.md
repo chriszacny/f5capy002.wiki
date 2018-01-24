@@ -32,7 +32,7 @@ Namely:
 If most of the above sounds completely foreign to you, keep a lookout in the future for F5CA courses aimed at programming fundamentals; in the meantime, take a look at this: [Learning Python](http://www.amazon.com/Learning-Python-Edition-Mark-Lutz/dp/1449355730).
 
 ## Python 2 vs Python 3
-In contrast to what the author says in the above tutorial, now is the time to start using __Python 3__ in all of your projects. Having said that, given the above tutorial is written in Python 2, we'll be using that. I will point out 2 vs 3 conflicts where they come up.
+In contrast to what the author says in the above tutorial, now is the time to start using __Python 3__ in all of your projects.
 
 ## What Next?
 * Please go through the steps on [Pre Class Setup Instructions](https://github.com/chriszacny/f5capy002/wiki/Pre-Class-Setup-Instructions) to get started.

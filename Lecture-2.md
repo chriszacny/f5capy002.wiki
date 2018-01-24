@@ -1,4 +1,4 @@
-Welcome back to F5CA Python 002. Today we're going to practice working with Python data structures; namely, strings, lists and dictionaries. We're also going to take a look at for loops to iterate over said structures. 
+Welcome back to F5CA Python 002. Today we're going to practice working with Python strings; in addition to starting to look at other types of sequences such as lists and dictionaries. 
 
 We'll focus most of our time in an interactive learning tool, so there won't be as much content here as in the previous lesson.
 

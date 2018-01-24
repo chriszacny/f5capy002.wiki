@@ -3,7 +3,7 @@ Welcome back to F5CA Python 002. Today we're going to practice working with Pyth
 We'll focus most of our time in an interactive learning tool, so there won't be as much content here as in the previous lesson.
 
 # Administrative Stuff
-Please use me as a resource if you are stuck / having issues with Python or your personal projects. You can reach out to me in MS Teams, Skype, or email: c.zacny@f5.com.
+Please feel free to use me as a resource if you are stuck / having issues with Python or your personal projects. You can reach out to me in MS Teams, Skype, or email: c.zacny@f5.com.
 
 Second, today and going forward, we're going to be using the Python 3 interpreter vs the Python 2 interpreter from last time; mainly because F5 is trying to modernize on Python 3.
 

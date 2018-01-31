@@ -8,10 +8,10 @@ Please feel free to use me as a resource if you are stuck / having issues with P
 # Setup
 If you didn't setup an account for Katacoda last time, please create an account at: [https://www.katacoda.com](https://www.katacoda.com), as this is the tool we'll be using today.
 
-# Introduction to Sequences
+# Introduction to Sequences via Lists
 Scenario [https://www.katacoda.com/chriszacny/scenarios/f5ca-python002-lesson2-sequences](https://www.katacoda.com/chriszacny/scenarios/f5ca-python002-lesson2-sequences)
 
-# Dictionaries Tuples and Other Sequences
+# Dictionaries, Tuples, and Other Sequences
 Scenario: ???
 
 # Introduction to Object Oriented Programming via the F5 Python SDK

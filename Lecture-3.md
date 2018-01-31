@@ -14,5 +14,5 @@ Scenario [https://www.katacoda.com/chriszacny/scenarios/f5ca-python002-lesson2-s
 # Dictionaries, Tuples, and Other Sequences
 Scenario: ???
 
-# Introduction to Object Oriented Programming via the F5 Python SDK
+# Introduction to Python Object Oriented Programming via the F5 Python SDK
 Scenario: ???

@@ -11,10 +11,7 @@ If you didn't setup an account for Katacoda last time, please create an account 
 # Introduction to Sequences
 Scenario [https://www.katacoda.com/chriszacny/scenarios/f5ca-python002-lesson2-sequences](https://www.katacoda.com/chriszacny/scenarios/f5ca-python002-lesson2-sequences)
 
-# Dictionaries
-Scenario: temp
-
-# Tuples and Other Sequences
+# Dictionaries Tuples and Other Sequences
 Scenario: ???
 
 # Introduction to Object Oriented Programming via the F5 Python SDK

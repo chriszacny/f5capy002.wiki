@@ -12,7 +12,7 @@ If you didn't setup an account for Katacoda last time, please create an account 
 Scenario [https://www.katacoda.com/chriszacny/scenarios/f5ca-python002-lesson2-sequences](https://www.katacoda.com/chriszacny/scenarios/f5ca-python002-lesson2-sequences)
 
 # Dictionaries and Tuples
-Scenario: ???
+Scenario: [https://www.katacoda.com/chriszacny/scenarios/f5ca-python002-lesson3-dictionaries-tuples](https://www.katacoda.com/chriszacny/scenarios/f5ca-python002-lesson3-dictionaries-tuples)
 
 # Introduction to Python Object Oriented Programming via the F5 Python SDK
 Scenario: ???

@@ -1,4 +1,4 @@
-Welcome back to F5CA Python 002. Today we're going to practice working with Python sequences starting with lists (as we didn't get to them last time), dictionaries and tuples; if we have time, we'll end by looking at some OOO via the F5 Python SDK. 
+Welcome back to F5CA Python 002. Today we're going to practice working with Python sequences starting with lists (as we didn't get to them last time), dictionaries and tuples; if we have time, we'll end by looking at a more comprehensive example of an actual Python program - we'll attempt to get the current memory usage of a BIG-IP via a tmsh command into a JSON structure. 
 
 Like last time, we'll focus most of our time in Katacoda, with exception to the last exercise.
 

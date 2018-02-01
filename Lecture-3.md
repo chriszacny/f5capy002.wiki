@@ -14,5 +14,13 @@ Scenario [https://www.katacoda.com/chriszacny/scenarios/f5ca-python002-lesson2-s
 # Dictionaries and Tuples
 Scenario: [https://www.katacoda.com/chriszacny/scenarios/f5ca-python002-lesson3-dictionaries-tuples](https://www.katacoda.com/chriszacny/scenarios/f5ca-python002-lesson3-dictionaries-tuples)
 
-# Introduction to Python Object Oriented Programming via the F5 Python SDK
-Scenario: ???
+# Introduction to Python Object Oriented Programming via tmsh
+Scenario: Demo
+
+Given everything we've covered, consider the case that I want to parse the output of:
+
+`tmsh show /sys memory`
+
+Into a well-formed JSON structure. I will demo what I come up with; try it out yourself. Can you parse the above output into something like:
+
+`{'Other Memory Used': ('72', '72', '73'), 'Swap Used': ('13', '12', '13'), 'TMM Memory Used': ('9', '9', '9')}`

@@ -24,3 +24,5 @@ Given everything we've covered, consider the case that I want to parse the outpu
 Into a well-formed JSON structure. I will demo what I come up with; try it out yourself. Can you parse the above output into something like:
 
 `{'Other Memory Used': ('72', '72', '73'), 'Swap Used': ('13', '12', '13'), 'TMM Memory Used': ('9', '9', '9')}`
+
+See https://github.com/chriszacny/f5capy002/blob/master/BIGIPMemoryExporter/memory_file_parser.py for my initial example. This example has several flaws; can you spot some? We will cover a more robust, "productionized" version next time.

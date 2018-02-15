@@ -9,11 +9,11 @@ Welcome back to our last session of F5CA Python 002. Today we're going to focus 
 
 Bottom line, take a few days, go heads down with one of the books above, and "know enough to be dangerous" :-) Practice; type out the examples in the books, even if they are easy. Trust me, it (two days of solid practice) will be worth your time!
 
-# pip, requests, sqlalchemy, and os
+# pip, requests, PyGreSQL, and os
 * "pip is a package management system used to install and manage software packages written in Python. Many packages can be found in the Python Package Index"
     * https://pypi.python.org/pypi
     * pip is installed by default with Python 3 distributions
-* asdf
+* Here is our lesson: [https://katacoda.com/chriszacny/scenarios/f5ca-python002-lesson4-modules](https://katacoda.com/chriszacny/scenarios/f5ca-python002-lesson4-modules)
 
 # Python Release Engineering with Docker
 * ASDF

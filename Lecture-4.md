@@ -17,4 +17,29 @@ Bottom line, take a few days, go heads down with one of the books above, and "kn
 * Here is our lesson: [https://katacoda.com/chriszacny/scenarios/f5ca-python002-lesson4-modules](https://katacoda.com/chriszacny/scenarios/f5ca-python002-lesson4-modules)
 
 # Python Release Engineering with Docker
-* ASDF
+Remember the application from last week? Let's build it into a Docker image and deploy it onto our internal Docker registry.
+```
+Get a copy of this repo onto your machine: 
+mkdir f5ca002
+git clone https://github.com/chriszacny/f5capy002.git .
+cd BIGIPMemoryExporter
+touch Dockerfile
+
+Dockerfile contents:
+FROM python:alpine
+LABEL maintainer="zacny"
+COPY memory_1_31_18 /
+COPY memory_file_parser.py /
+ENTRYPOINT ["python", "memory_file_parser.py"]
+
+Build the image: 
+docker build -t quay.pdsea.f5net.com/zacny/testmem .
+
+Run it:
+docker run quay.pdsea.f5net.com/zacny/testmem
+
+Distribute it:
+docker login quay.pdsea.f5net.com
+docker push quay.pdsea.f5net.com/zacny/testmem
+
+```

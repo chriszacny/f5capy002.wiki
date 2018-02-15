@@ -2,12 +2,12 @@
 Welcome back to our last session of F5CA Python 002. Today we're going to focus on wrapping learning about core Python up with some resources I'll present to you to take your knowledge of Python to the next level. We'll then dive into a few Python modules I think you'll find useful; namely the requests package and sqlalchemy. Finally, we'll take the application we started working on last week and "Dockerize" it; namely get it ready for release/distribution to interested parties.
 
 # Resources
-* Fluent Python: http://shop.oreilly.com/product/0636920032519.do 
-* Effective Python: https://www.amazon.com/Effective-Python-Specific-Software-Development/dp/0134034287
-* Learning Python: http://shop.oreilly.com/product/0636920028154.do
-* The Docker Book: https://www.dockerbook.com/
+* (Intermediate / Advanced) Fluent Python: http://shop.oreilly.com/product/0636920032519.do 
+* (Intermediate / Advanced) Effective Python: https://www.amazon.com/Effective-Python-Specific-Software-Development/dp/0134034287
+* (Beginner) Learning Python: http://shop.oreilly.com/product/0636920028154.do
+* (Beginner) The Docker Book: https://www.dockerbook.com/
 
-Bottom line, take a few days, go heads down with one of the books above, and "know enough to be dangerous" :-) Practice; type out the examples in the books, even if they are easy.
+Bottom line, take a few days, go heads down with one of the books above, and "know enough to be dangerous" :-) Practice; type out the examples in the books, even if they are easy. Trust me, it (two days of solid practice) will be worth your time!
 
 # pip, requests, and sqlalchemy
 * "pip is a package management system used to install and manage software packages written in Python. Many packages can be found in the Python Package Index"

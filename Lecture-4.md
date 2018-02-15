@@ -1,5 +1,5 @@
 # Overview and Resources
-Welcome back to our last session of F5CA Python 002. Today we're going to focus on wrapping learning about core Python up with some resources I'll present to you to take your knowledge of Python to the next level. We'll then dive into a few Python modules I think you'll find useful. Finally, we'll take the application we started working on last week and "Dockerize" it; namely get it ready for release/distribution to interested parties.
+Welcome back to our last session of F5CA Python 002. Today we're going to focus on wrapping learning about core Python up with some resources I'll present to you to take your knowledge of Python to the next level. We'll then dive into a few Python packages / modules I think you'll find useful. Finally, we'll take the application we started working on last week and "Dockerize" it; namely get it ready for release/distribution to interested parties.
 
 # Resources
 * (Intermediate / Advanced) Fluent Python: http://shop.oreilly.com/product/0636920032519.do 

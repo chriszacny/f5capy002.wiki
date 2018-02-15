@@ -5,6 +5,7 @@ Welcome back to our last session of F5CA Python 002. Today we're going to focus 
 * (Intermediate / Advanced) Fluent Python: http://shop.oreilly.com/product/0636920032519.do 
 * (Intermediate / Advanced) Effective Python: https://www.amazon.com/Effective-Python-Specific-Software-Development/dp/0134034287
 * (Beginner) Learning Python: http://shop.oreilly.com/product/0636920028154.do
+* (Beginner) Python Playground: https://nostarch.com/pythonplayground
 * (Beginner) The Docker Book: https://www.dockerbook.com/
 * (Beginner) Online docker practice: https://www.katacoda.com/courses/docker
 
